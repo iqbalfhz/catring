@@ -1,0 +1,54 @@
+/* ============================================
+   LAYOUT & SECTIONS
+   ============================================ */
+
+.hero {
+  background: linear-gradient(135deg, #fef3c7 0%, #fed7aa 100%);
+}
+
+.hero-content {
+  gap: var(--spacing-xl);
+}
+
+.hero-content h1 {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.hero-content p {
+  animation: fadeInUp 0.8s ease-out 0.2s forwards;
+  opacity: 0;
+}
+
+.features-section {
+  padding: var(--spacing-2xl) var(--spacing-md);
+}
+
+.gallery-section {
+  background-color: #f3f4f6;
+}
+
+.gallery-grid {
+  gap: var(--spacing-lg);
+}
+
+.testimonial-section {
+  background-color: #1f2937;
+}
+
+.cta-section {
+  background: linear-gradient(
+    135deg,
+    var(--primary-color) 0%,
+    var(--primary-dark) 100%
+  );
+  color: white;
+}
+
+footer {
+  background-color: #111827;
+  color: #d1d5db;
+}
+
+footer a:hover {
+  color: var(--primary-light);
+}

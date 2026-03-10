@@ -1,0 +1,23 @@
+# Robots.txt for Cici Catring website
+# Controls search engine crawler access
+
+# Allow all crawlers
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+# Specify sitemap location
+Sitemap: https://cici-catring.com/sitemap.xml
+
+# Crawl-delay in seconds (optional - for slow servers)
+# Crawl-delay: 1
+
+# Specific crawlers
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1

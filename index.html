@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+  <head>
+    <!-- Primary Meta Tags -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#b45309" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+
+    <title>
+      Cici Catring - Catering Premium Tangerang | Semua Kategori Acara
+    </title>
+    <meta
+      name="description"
+      content="Cici Catring melayani catering premium untuk semua kategori acara di Tangerang. Kualitas terjamin, fleksibel, tepat waktu. Minimum 20 pcs, area Tangerang."
+    />
+    <meta
+      name="keywords"
+      content="catering tangerang, catering acara, katering premium, catering murah, catering pernikahan, catering arisan, catering rapat"
+    />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="business.business" />
+    <meta property="og:url" content="https://cici-catring.com/" />
+    <meta
+      property="og:title"
+      content="Cici Catring - Catering Premium Tangerang"
+    />
+    <meta
+      property="og:description"
+      content="Catering berkualitas untuk semua kategori acara. Fleksibel, tepat waktu, area Tangerang."
+    />
+    <meta
+      property="og:image"
+      content="https://picsum.photos/seed/hero/1200/630"
+    />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="id_ID" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://cici-catring.com/" />
+    <meta
+      property="twitter:title"
+      content="Cici Catring - Catering Premium Tangerang"
+    />
+    <meta
+      property="twitter:description"
+      content="Catering berkualitas untuk semua kategori acara di Tangerang."
+    />
+    <meta
+      property="twitter:image"
+      content="https://picsum.photos/seed/hero/1200/630"
+    />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://cici-catring.com/" />
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Cici Catring",
+        "image": "https://picsum.photos/seed/hero/1200/600",
+        "description": "Catering premium untuk semua kategori acara dengan kualitas terjamin, fleksibel, dan tepat waktu.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Tangerang",
+          "addressRegion": "Banten",
+          "postalCode": "15143",
+          "addressCountry": "ID"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "Customer Service",
+          "telephone": "+62-821-2459-0919",
+          "availableLanguage": ["id", "en"]
+        },
+        "url": "https://cici-catring.com/",
+        "priceRange": "IDR",
+        "areaServed": "Tangerang",
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "08:00",
+          "closes": "20:00"
+        }
+      }
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- DaisyUI -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@3.9.4/dist/full.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+
+    <!-- Custom CSS (Modular) -->
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+    <link rel="stylesheet" href="assets/css/animations.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+
+    <script>
+      // DaisyUI config
+      tailwind.config = {
+        daisyui: {
+          themes: ["light", "dark"],
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-base-100">
+    <!-- NAVBAR / HEADER -->
+    <nav class="navbar bg-base-200 shadow-lg sticky top-0 z-50">
+      <div class="flex-1">
+        <a href="index.html" class="btn btn-ghost text-2xl font-bold">
+          <span class="text-amber-600">Cici</span> Catring
+        </a>
+      </div>
+      <div class="flex-none gap-4">
+        <ul class="menu menu-horizontal px-1 hidden md:flex">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">Tentang</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Kontak</a></li>
+        </ul>
+
+        <!-- Mobile menu -->
+        <div class="dropdown dropdown-end md:hidden">
+          <label tabindex="0" class="btn btn-ghost btn-circle">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </label>
+          <ul
+            tabindex="0"
+            class="dropdown-content z-[1] menu p-2 shadow bg-base-100 rounded-box w-52"
+          >
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Tentang</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="contact.html">Kontak</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section
+      id="home"
+      class="hero bg-gradient-to-r from-amber-50 via-orange-50 to-amber-50 py-20 lg:py-32"
+    >
+      <div class="hero-content flex-col lg:flex-row-reverse gap-8 max-w-7xl">
+        <figure class="lg:w-1/2">
+          <img
+            src="https://picsum.photos/seed/hero/1200/600"
+            alt="Catering berkualitas Cici Catring"
+            class="w-full rounded-xl shadow-2xl hover:shadow-3xl transition-shadow duration-300"
+          />
+        </figure>
+        <div class="lg:w-1/2">
+          <h1 class="text-4xl lg:text-5xl font-bold text-base-900 mb-4">
+            Catering Semua Kategori untuk Acara Anda
+          </h1>
+          <p class="text-xl text-base-600 mb-6 font-light">
+            Fleksibel, Berkualitas, Tepat Waktu
+          </p>
+          <p class="text-lg text-base-500 mb-8">
+            Dari nasi kuning, prasmanan, hingga luxury catering — kami siapkan
+            semua sesuai budget dan preferensi Anda.
+          </p>
+          <a
+            href="https://wa.me/6282124590919?text=Halo%20Cici%20Catring%2C%20saya%20tertarik%20dengan%20layanan%20catering%20Anda.%20Mohon%20info%20lebih%20lanjut."
+            class="btn btn-lg bg-amber-600 hover:bg-amber-700 text-white border-0"
+          >
+            💬 Hubungi via WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="py-20 px-4 bg-base-100">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-4xl font-bold text-center mb-12 text-base-900">
+          Mengapa Pilih Kami?
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Feature Card 1 -->
+          <div
+            class="card bg-base-200 shadow-md hover:shadow-xl hover:scale-105 transition-all duration-300"
+          >
+            <div class="card-body">
+              <div class="text-4xl mb-3">🍽️</div>
+              <h3 class="card-title text-xl text-amber-600">Semua Kategori</h3>
+              <p class="text-sm text-base-600">
+                Dari nasi kuning, prasmanan, hingga luxury catering — semua kami
+                kuasai.
+              </p>
+            </div>
+          </div>
+
+          <!-- Feature Card 2 -->
+          <div
+            class="card bg-base-200 shadow-md hover:shadow-xl hover:scale-105 transition-all duration-300"
+          >
+            <div class="card-body">
+              <div class="text-4xl mb-3">⚡</div>
+              <h3 class="card-title text-xl text-amber-600">Fleksibel</h3>
+              <p class="text-sm text-base-600">
+                Customize menu, budget, jumlah porsi sesuai kebutuhan acara
+                Anda.
+              </p>
+            </div>
+          </div>
+
+          <!-- Feature Card 3 -->
+          <div
+            class="card bg-base-200 shadow-md hover:shadow-xl hover:scale-105 transition-all duration-300"
+          >
+            <div class="card-body">
+              <div class="text-4xl mb-3">✨</div>
+              <h3 class="card-title text-xl text-amber-600">Berkualitas</h3>
+              <p class="text-sm text-base-600">
+                Bahan pilihan, resep terbukti, higienitas terjamin untuk
+                kepuasan Anda.
+              </p>
+            </div>
+          </div>
+
+          <!-- Feature Card 4 -->
+          <div
+            class="card bg-base-200 shadow-md hover:shadow-xl hover:scale-105 transition-all duration-300"
+          >
+            <div class="card-body">
+              <div class="text-4xl mb-3">⏰</div>
+              <h3 class="card-title text-xl text-amber-600">Tepat Waktu</h3>
+              <p class="text-sm text-base-600">
+                Pengiriman on-time & tim profesional siap melayani dengan
+                sempurna.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section class="py-20 px-4 bg-base-200">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-4xl font-bold text-center mb-12 text-base-900">
+          Galeri Hasil Karya
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div
+            class="overflow-hidden rounded-xl shadow-md hover:shadow-xl hover:scale-105 transition-all duration-300"
+          >
+            <img
+              src="https://picsum.photos/seed/gallery1/800/600"
+              alt="Catering hasil karya 1"
+              class="w-full h-64 object-cover"
+            />
+          </div>
+          <div
+            class="overflow-hidden rounded-xl shadow-md hover:shadow-xl hover:scale-105 transition-all duration-300"
+          >
+            <img
+              src="https://picsum.photos/seed/gallery2/800/600"
+              alt="Catering hasil karya 2"
+              class="w-full h-64 object-cover"
+            />
+          </div>
+          <div
+            class="overflow-hidden rounded-xl shadow-md hover:shadow-xl hover:scale-105 transition-all duration-300"
+          >
+            <img
+              src="https://picsum.photos/seed/gallery3/800/600"
+              alt="Catering hasil karya 3"
+              class="w-full h-64 object-cover"
+            />
+          </div>
+          <div
+            class="overflow-hidden rounded-xl shadow-md hover:shadow-xl hover:scale-105 transition-all duration-300"
+          >
+            <img
+              src="https://picsum.photos/seed/gallery4/800/600"
+              alt="Catering hasil karya 4"
+              class="w-full h-64 object-cover"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL SECTION -->
+    <section class="py-20 px-4 bg-base-100">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-4xl font-bold text-center mb-12 text-base-900">
+          Apa Kata Client Kami?
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Testimonial Card 1 -->
+          <div class="card bg-base-200 shadow-md">
+            <div class="card-body">
+              <div class="text-yellow-500 text-xl mb-2">⭐⭐⭐⭐⭐</div>
+              <p class="italic text-base-600 mb-4">
+                "Catering Cici Catring luar biasa! Rasa enak, presentasi bagus,
+                delivery tepat waktu. Tim sangat responsif."
+              </p>
+              <div class="font-semibold text-amber-600">Ibu Siti</div>
+              <div class="text-sm text-base-500">Corporate Event, Jakarta</div>
+            </div>
+          </div>
+
+          <!-- Testimonial Card 2 -->
+          <div class="card bg-base-200 shadow-md">
+            <div class="card-body">
+              <div class="text-yellow-500 text-xl mb-2">⭐⭐⭐⭐⭐</div>
+              <p class="italic text-base-600 mb-4">
+                "Tim profesional, detail, dan sangat responsif. Acara wedding
+                kami sempurna berkat catering mereka!"
+              </p>
+              <div class="font-semibold text-amber-600">Budi</div>
+              <div class="text-sm text-base-500">
+                Wedding Organizer, Tangerang
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial Card 3 -->
+          <div class="card bg-base-200 shadow-md">
+            <div class="card-body">
+              <div class="text-yellow-500 text-xl mb-2">⭐⭐⭐⭐⭐</div>
+              <p class="italic text-base-600 mb-4">
+                "Harga fair, kualitas premium. Definitely akan order lagi untuk
+                gathering dan acara berikutnya."
+              </p>
+              <div class="font-semibold text-amber-600">Maria & Tim</div>
+              <div class="text-sm text-base-500">
+                Community Event, Tangerang
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section
+      class="py-20 px-4 bg-gradient-to-r from-amber-600 to-amber-700 text-white"
+    >
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-4xl font-bold mb-6">Siap untuk Pesan?</h2>
+        <p class="text-xl mb-8 opacity-90">
+          Hubungi kami sekarang juga melalui WhatsApp untuk konsultasi gratis
+          dan penawaran terbaik!
+        </p>
+        <a
+          href="https://wa.me/6282124590919?text=Halo%20Cici%20Catring%2C%20saya%20tertarik%20dengan%20layanan%20catering%20Anda.%20Mohon%20info%20lebih%20lanjut."
+          class="btn btn-lg bg-white hover:bg-base-200 text-amber-600 border-0 font-bold"
+        >
+          💬 Chat WhatsApp Sekarang
+        </a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer bg-base-900 text-base-content p-10">
+      <div class="max-w-6xl mx-auto w-full">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+          <div>
+            <h3 class="text-xl font-bold text-amber-500 mb-4">Cici Catring</h3>
+            <p class="text-sm text-base-400">
+              Catering premium untuk semua kategori acara. Fleksibel,
+              berkualitas, tepat waktu.
+            </p>
+          </div>
+          <div>
+            <h4 class="font-bold mb-4 text-amber-500">Navigasi</h4>
+            <ul class="text-sm text-base-400 space-y-2">
+              <li>
+                <a href="index.html" class="hover:text-amber-500">Home</a>
+              </li>
+              <li>
+                <a href="about.html" class="hover:text-amber-500"
+                  >Tentang Kami</a
+                >
+              </li>
+              <li>
+                <a href="menu.html" class="hover:text-amber-500"
+                  >Menu & Paket</a
+                >
+              </li>
+              <li>
+                <a href="contact.html" class="hover:text-amber-500">Kontak</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold mb-4 text-amber-500">Kontak</h4>
+            <p class="text-sm text-base-400">
+              <strong>WhatsApp:</strong> +62 821-2459-0919<br />
+              <strong>Area:</strong> Tangerang<br />
+              <strong>Min Order:</strong> 20 pcs
+            </p>
+          </div>
+        </div>
+        <div class="divider"></div>
+        <div class="text-center text-base-500 text-sm">
+          <p>&copy; 2026 Cici Catring. Semua hak cipta dilindungi.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="assets/js/main.js"></script>
+  </body>
+</html>
